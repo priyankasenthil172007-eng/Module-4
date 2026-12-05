@@ -1,6 +1,6 @@
 # 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
-## NAME: MONISHA P
-## REF NO: 25018486
+## NAME: PRIYANKA S
+## REGISTER NO: 212225050040
 This Python program demonstrates how to sort a dictionary:
 - Alphabetically by keys
 - Alphabetically by values

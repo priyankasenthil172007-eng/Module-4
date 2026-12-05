@@ -1,6 +1,6 @@
 ## Dictionary Operations in Python: Merging Two Dictionaries
-## ANME: MONISHA P
-## REF NO: 25018486
+## NAME: PRIYANKA S
+## REGISTER NO: 212225050040
 ## 🎯 Aim
 To write a Python program that merges **two dictionaries** and combines their key-value pairs.
 
